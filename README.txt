@@ -1,65 +1,71 @@
-PERSONAL WEBSITE (SAMPLE VERSION)
-=================================
+ACADEMIC PERSONAL WEBSITE (SAMPLE)
+==================================
 
-What's in this folder
----------------------
-index.html            Home page (about, photos, documents, contact) + hosting check
-projects.html         A second page, to test links between pages
-404.html              "Page not found" page (most hosts use it automatically)
-css/style.css         All the colours, fonts and layout
-js/main.js            The hosting check (delete after testing)
-images/               profile.jpg, photo-1.jpg, photo-2.jpg, photo-3.png,
-                      photo-4.webp, favicon.png
-docs/                 resume.pdf (1 page), sample-document.pdf (3 pages)
+Plain HTML and CSS. No build step, no frameworks. Works on any host
+(GitHub Pages, Netlify, Hostinger, cPanel, etc.).
 
 
-How to test your hosting
-------------------------
-1. Upload EVERYTHING INSIDE this folder to your host, keeping the
-   css, js, images and docs folders as they are.
-   index.html must sit at the top level of your site, e.g.
-       public_html/index.html          (cPanel / Hostinger / GoDaddy)
-       htdocs/index.html               (InfinityFree / some others)
-       repository root/index.html      (GitHub Pages)
-       or drag this folder onto Netlify Drop / Vercel / Cloudflare Pages.
-2. Open your site's web address in a browser.
-3. Look at the "Hosting check" box at the top of the home page:
-     green  = every file loaded correctly
-     red    = something is missing; the details say which file and why
-     amber  = notes only (e.g. HTTPS not switched on yet)
-4. Also try by hand:
-     - click Projects in the menu, then "Back to the home page"
-     - click each photo to open it full size
-     - Open and Download both PDFs
-     - visit  yoursite.com/nothing-here  to see the 404 page
-     - open the site on your phone
-
-Tip: double-clicking index.html on your computer works too, but the
-check can only test images there. PDFs, the second page and the 404
-test need the site to be on a real web host.
+Pages
+-----
+index.html            Home: photo, links, short bio, current role, news,
+                      selected publications
+publications.html     Papers grouped by year, with preview image and
+                      Abstract / BibTeX / PDF / Code buttons
+projects.html         Project cards (Research and Side projects)
+project-example.html  Template for one project's own page
+talks.html            Talks and posters, with Slides / Video buttons
+cv.html               CV with a "Download CV (PDF)" button
+404.html              Shown when someone follows a broken link
+check.html            Hosting test (not in the menu, see below)
 
 
-If something fails
-------------------
-- File names are case-sensitive on most hosts: "Photo-1.JPG" is not
-  "photo-1.jpg". Keep everything lowercase.
-- Folder structure matters: the site expects css/style.css, not
-  style.css at the top level.
-- A PDF that says "served as text/html" usually means the file is
-  missing and the host sent a different page in its place.
-- WebP failing alone: ask your host to allow the image/webp type.
+Folders
+-------
+css/style.css         Colours, fonts and layout for every page
+js/main.js            Abstract / BibTeX toggles and the Copy button
+js/check.js           Used only by check.html
+images/               profile.jpg (your photo), favicon.png (tab icon),
+                      pub-1..4 (publication previews), photo-1.jpg and
+                      photo-4.webp (side-project cards)
+docs/                 cv.pdf, paper-2025.pdf, paper-2024.pdf,
+                      slides-sample.pdf
+
+
+Testing your hosting
+--------------------
+1. Upload everything inside this folder, keeping the subfolders.
+   index.html must be at the top level of the site.
+2. Open  your-site-address/check.html
+   Green = all files are found. Red items name the file and the fix.
+3. Click through every menu item, open a PDF, try the Abstract and
+   BibTeX buttons, and open the site on your phone.
+
+Most common problem: file names are case-sensitive on web hosts.
+"Profile.JPG" is not "profile.jpg". Keep every name lowercase.
 
 
 Making it yours
 ---------------
-- index.html and projects.html: replace "Your Name" and everything in
-  [square brackets]. Update the email and social links.
-- images/: replace profile.jpg with your photo (a square one looks
-  best). Keep the same file names, or update them in the HTML.
-- docs/: replace resume.pdf with your own resume, same file name.
-- css/style.css: change the colours at the top (the :root section).
-- When the site works, delete the <aside> ... </aside> hosting-check
-  block and the <script src="js/main.js"> line in index.html, and the
-  js folder.
-- 404.html: if your site lives in a subfolder (for example
-  username.github.io/my-site/), change href="/" to href="/my-site/".
+- Search every .html file for "Your Name", "Example" and "[" and
+  replace them with your details.
+- Replace images/profile.jpg with a square photo of you.
+- Replace docs/cv.pdf with your CV (keep the name, or update the links).
+- Add a paper: in publications.html copy one <li class="pub"> ... </li>
+  block. Give its Abstract/BibTeX boxes new ids (e.g. abs-2026a,
+  bib-2026a) and use the same ids in the buttons' data-reveal="".
+- Add a project: copy one <a class="card"> block in projects.html, and
+  copy project-example.html to a new file for its page.
+- Colours: change --accent and the other values at the top of
+  css/style.css. Dark mode follows the visitor's device automatically.
+- When you're done testing, delete check.html and js/check.js.
+
+
+GitHub Pages in 5 steps
+-----------------------
+1. Create a free account at github.com.
+2. Create a new public repository named  your-username.github.io
+3. Click "uploading an existing file" and drag in everything inside
+   this folder (not the folder itself). Commit.
+4. Settings > Pages > Source: "Deploy from a branch", branch "main",
+   folder "/ (root)". Save.
+5. After a minute, visit https://your-username.github.io/check.html

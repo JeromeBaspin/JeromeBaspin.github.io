@@ -3,123 +3,94 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name | Personal website</title>
-  <meta name="description" content="The personal website of Your Name.">
+  <title>Your Name</title>
+  <meta name="description" content="Your Name, PhD student at Example University. Research, publications, projects and CV.">
   <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="index.html">Your Name</a>
+      <a class="site-name" href="index.html">Your Name</a>
       <nav aria-label="Main">
         <ul class="nav">
-          <li><a href="#about">About</a></li>
-          <li><a href="#photos">Photos</a></li>
-          <li><a href="#documents">Documents</a></li>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="publications.html">Publications</a></li>
           <li><a href="projects.html">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="talks.html">Talks</a></li>
+          <li><a href="cv.html">CV</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main" class="wrap">
 
-    <!-- HOSTING CHECK: delete this whole <aside> (and js/main.js) once your site works. -->
-    <aside class="wrap" aria-label="Hosting check">
-      <details class="check" id="check" open>
-        <summary>
-          <span class="check-dot" id="check-dot" aria-hidden="true"></span>
-          <span id="check-summary">Hosting check couldn't start because js/main.js didn't load. Check that the js folder was uploaded.</span>
-        </summary>
-        <ul class="check-list" id="check-list"></ul>
-        <p class="check-note">This box is only for testing. Remove it from index.html when you're happy with your site.</p>
-      </details>
-    </aside>
-
-    <section class="wrap intro" id="about">
-      <img class="portrait" src="images/profile.jpg" width="600" height="600" alt="Portrait of Your Name">
-      <div class="intro-text">
-        <h1>Hi, I'm Your Name.</h1>
-        <p class="lede">I'm a [your role] based in [your city]. I enjoy [one or two things you do or care about], and this site is where I share my work.</p>
-        <p>Right now I'm [what you're working on or studying]. Before that, I [a line about your background].</p>
-        <p class="actions">
-          <a class="button" href="docs/resume.pdf" download>Download my resume</a>
-          <a class="button button-quiet" href="#contact">Get in touch</a>
-        </p>
-      </div>
-    </section>
-
-    <section class="wrap section" id="photos">
-      <h2>Photos</h2>
-      <p class="section-intro">Sample images in three formats. Click any one to open it full size.</p>
-      <div class="gallery">
-        <figure>
-          <a href="images/photo-1.jpg"><img src="images/photo-1.jpg" width="1200" height="800" alt="Purple hills under an orange sunrise"></a>
-          <figcaption>Hills at dawn (JPG)</figcaption>
-        </figure>
-        <figure>
-          <a href="images/photo-2.jpg"><img src="images/photo-2.jpg" width="1200" height="800" alt="Full moon over a calm night sea"></a>
-          <figcaption>Moon over the sea (JPG)</figcaption>
-        </figure>
-        <figure>
-          <a href="images/photo-3.png"><img src="images/photo-3.png" width="1200" height="800" alt="City skyline at night with lit windows"></a>
-          <figcaption>City at night (PNG)</figcaption>
-        </figure>
-        <figure>
-          <a href="images/photo-4.webp"><img src="images/photo-4.webp" width="1200" height="800" alt="Layers of green pine trees"></a>
-          <figcaption>Pine forest (WebP)</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="wrap section" id="documents">
-      <h2>Documents</h2>
-      <p class="section-intro">PDFs open in your browser, or you can download them.</p>
-      <ul class="docs">
-        <li>
-          <div>
-            <p class="doc-name">Resume</p>
-            <p class="doc-meta">PDF, 1 page, 3 KB</p>
-          </div>
-          <div class="doc-links">
-            <a href="docs/resume.pdf" target="_blank" rel="noopener">Open</a>
-            <a href="docs/resume.pdf" download>Download</a>
-          </div>
-        </li>
-        <li>
-          <div>
-            <p class="doc-name">Sample document</p>
-            <p class="doc-meta">PDF, 3 pages with a table and an image, 67 KB</p>
-          </div>
-          <div class="doc-links">
-            <a href="docs/sample-document.pdf" target="_blank" rel="noopener">Open</a>
-            <a href="docs/sample-document.pdf" download>Download</a>
-          </div>
-        </li>
+    <section class="hero">
+      <img class="avatar" src="images/profile.jpg" width="600" height="600" alt="Photo of Your Name">
+      <h1>Your Name</h1>
+      <p class="role">PhD Student, Example University</p>
+      <ul class="profile-links">
+        <li><a href="mailto:you@example.com">Email</a></li>
+        <li><a href="https://scholar.google.com/">Google Scholar</a></li>
+        <li><a href="https://github.com/your-username">GitHub</a></li>
+        <li><a href="https://orcid.org/0000-0000-0000-0000">ORCID</a></li>
+        <li><a href="https://www.linkedin.com/in/your-username">LinkedIn</a></li>
       </ul>
     </section>
 
-    <section class="wrap section" id="contact">
-      <h2>Contact</h2>
-      <p>The best way to reach me is by email at <a href="mailto:you@example.com">you@example.com</a>. I usually reply within a couple of days.</p>
-      <ul class="links">
-        <li><a href="https://github.com/your-username" rel="me">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/your-username" rel="me">LinkedIn</a></li>
-        <li><a href="https://instagram.com/your-username" rel="me">Instagram</a></li>
+    <section class="bio">
+      <p>Hello, and welcome to my page.</p>
+      <p>I'm a <strong>PhD student in [your field]</strong> at <strong>Example University</strong>, working on <strong>[your research topic]</strong>. My work combines <strong>[method one]</strong> and <strong>[method two]</strong> to answer questions about [the big question you care about].</p>
+      <p>Before my PhD, I studied [subject] at Example Institute of Technology and spent a summer at Example Research Institute building [a tool or dataset]. I care about <strong>open science</strong>, so most of my code and data are public on <a href="https://github.com/your-username">GitHub</a>.</p>
+      <p>Outside research, I enjoy [a hobby or two].</p>
+    </section>
+
+    <section class="section">
+      <h2>Current role</h2>
+      <p class="role-title">Doctoral Researcher</p>
+      <ul class="plain-list">
+        <li><a href="https://example.com">Example Lab</a>, led by Prof. A. Advisor</li>
+        <li><a href="https://example.com">Department of Example Studies</a></li>
+        <li><a href="https://example.com">Example University</a></li>
       </ul>
+    </section>
+
+    <section class="section">
+      <h2>News</h2>
+      <ul class="news">
+        <li><time datetime="2025-11">Nov 2025</time><span>Gave a talk at Example Conference 2025. <a href="talks.html">Slides are here.</a></span></li>
+        <li><time datetime="2025-09">Sep 2025</time><span>Our paper on [topic] was published in the Journal of Examples.</span></li>
+        <li><time datetime="2025-06">Jun 2025</time><span>Started a three-month research visit at Example Research Institute.</span></li>
+        <li><time datetime="2024-07">Jul 2024</time><span>Won the Best Poster Award at Example Conference.</span></li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Selected publications</h2>
+      <ul class="compact-pubs">
+        <li>
+          <p class="pub-title"><a href="docs/paper-2025.pdf">A clear title for your most recent paper</a></p>
+          <p class="pub-authors"><strong>Your Name</strong>, A. Author, B. Researcher</p>
+          <p class="pub-venue"><em>Journal of Examples</em>, 2025</p>
+        </li>
+        <li>
+          <p class="pub-title"><a href="docs/paper-2024.pdf">Title of a conference paper</a></p>
+          <p class="pub-authors">C. Colleague, <strong>Your Name</strong>, A. Advisor</p>
+          <p class="pub-venue"><em>Proceedings of the Example Conference (EXCONF)</em>, 2024</p>
+        </li>
+      </ul>
+      <a class="more" href="publications.html">See all publications</a>
     </section>
 
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>&copy; 2026 Your Name. Made by hand, hosted on [your host].</p>
+      <p>&copy; 2026 Your Name. Last updated December 2026.</p>
     </div>
   </footer>
-
-  <script src="js/main.js"></script>
 </body>
 </html>

@@ -4,68 +4,91 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects | Your Name</title>
-  <meta name="description" content="Projects by Your Name.">
+  <meta name="description" content="Research and side projects by Your Name.">
   <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="index.html">Your Name</a>
+      <a class="site-name" href="index.html">Your Name</a>
       <nav aria-label="Main">
         <ul class="nav">
-          <li><a href="index.html#about">About</a></li>
-          <li><a href="index.html#photos">Photos</a></li>
-          <li><a href="index.html#documents">Documents</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="publications.html">Publications</a></li>
           <li><a href="projects.html" aria-current="page">Projects</a></li>
-          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="talks.html">Talks</a></li>
+          <li><a href="cv.html">CV</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main class="wrap">
-    <section class="section page-top">
+  <main id="main" class="wrap">
+    <div class="page-head">
       <h1>Projects</h1>
-      <p class="lede">A few things I've made. If you reached this page from the home page, links between pages are working.</p>
+      <p>Tools, datasets and other things I've built. Click a project for details.</p>
+    </div>
 
-      <ul class="projects">
-        <li>
-          <img src="images/photo-3.png" width="1200" height="800" alt="City skyline at night">
-          <div>
-            <h2>[Project one]</h2>
-            <p>What it is, who it's for, and what you did. Two or three sentences is plenty.</p>
-            <p class="project-meta">[Year] | [Tools you used] | <a href="#">See the project</a></p>
-          </div>
-        </li>
-        <li>
-          <img src="images/photo-4.webp" width="1200" height="800" alt="Pine forest">
-          <div>
-            <h2>[Project two]</h2>
-            <p>Describe the problem you solved or the thing you learned while building it.</p>
-            <p class="project-meta">[Year] | [Tools you used] | <a href="#">See the project</a></p>
-          </div>
-        </li>
-        <li>
-          <img src="images/photo-2.jpg" width="1200" height="800" alt="Moon over the sea">
-          <div>
-            <h2>[Project three]</h2>
-            <p>A smaller or older project still worth showing. Link to a write-up or a PDF if you have one.</p>
-            <p class="project-meta">[Year] | [Tools you used] | <a href="docs/sample-document.pdf">Read the write-up (PDF)</a></p>
-          </div>
-        </li>
-      </ul>
+    <h2 class="category">Research</h2>
+    <div class="cards">
+      <!-- Copy one <a class="card"> block to add a project. -->
+      <a class="card" href="project-example.html">
+        <img src="images/pub-3.png" width="600" height="400" alt="">
+        <div class="card-body">
+          <h3>Open-source analysis package</h3>
+          <p>A Python package that turns raw measurements into clean, reproducible results. Used by three labs.</p>
+          <p class="meta">2024 to present</p>
+          <ul class="tags"><li>Python</li><li>Open source</li></ul>
+        </div>
+      </a>
+      <a class="card" href="project-example.html">
+        <img src="images/pub-4.jpg" width="600" height="400" alt="">
+        <div class="card-body">
+          <h3>Benchmark dataset</h3>
+          <p>A public dataset of 10,000 labelled samples for comparing methods fairly.</p>
+          <p class="meta">2023 to 2024</p>
+          <ul class="tags"><li>Data</li><li>Benchmark</li></ul>
+        </div>
+      </a>
+      <a class="card" href="project-example.html">
+        <img src="images/pub-2.png" width="600" height="400" alt="">
+        <div class="card-body">
+          <h3>Results explorer</h3>
+          <p>A small web app for browsing every figure from our 2025 paper.</p>
+          <p class="meta">2025</p>
+          <ul class="tags"><li>Web</li><li>Visualisation</li></ul>
+        </div>
+      </a>
+    </div>
 
-      <p><a href="index.html">Back to the home page</a></p>
-    </section>
+    <h2 class="category">Side projects</h2>
+    <div class="cards">
+      <a class="card" href="project-example.html">
+        <img src="images/photo-1.jpg" width="1200" height="800" alt="">
+        <div class="card-body">
+          <h3>Landscape photography</h3>
+          <p>Photos from field trips and conference travel.</p>
+          <p class="meta">Ongoing</p>
+        </div>
+      </a>
+      <a class="card" href="project-example.html">
+        <img src="images/photo-4.webp" width="1200" height="800" alt="">
+        <div class="card-body">
+          <h3>Hiking log</h3>
+          <p>Routes, maps and notes from weekend hikes.</p>
+          <p class="meta">Ongoing</p>
+        </div>
+      </a>
+    </div>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>&copy; 2026 Your Name. Made by hand, hosted on [your host].</p>
+      <p>&copy; 2026 Your Name. Last updated December 2026.</p>
     </div>
   </footer>
-
 </body>
 </html>
